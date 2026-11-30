@@ -1,50 +1,56 @@
-<div align="center">
+<img src="assets/banner.svg" alt="Rohit Ram R, software developer. Mobile and web apps, end to end. Chennai, India." width="100%" />
 
-<img src="assets/banner.svg" alt="Hi, I'm Rohit Ram R. Student developer at Loyola College, Chennai, building Pulse." width="100%" />
+### About
 
-</div>
+I'm a software developer in Chennai. I build mobile and web products from first sketch to release: design, frontend, backend, database, CI and deployment.
 
-### 👋 About me
+- 📱 Cross-platform mobile apps with React Native and Expo
+- 🌐 Websites and web apps for businesses, institutions and conferences
+- 🗄️ Postgres-first backends with Supabase, plus Node, Python and Docker services
 
-- 🎓 Student at **Loyola College, Chennai**
-- 🦖 Building **Pulse**, the verified campus app for Loyola students (Android + iOS, one Expo codebase, Supabase backend)
-- 🌐 I also build websites and web apps for clients and college departments
-- 🧰 I like shipping real products end to end: design, mobile, backend, CI and store release
+### Tech
 
-### 🧰 Tech I use
+![TypeScript](https://img.shields.io/badge/TypeScript-1C1714?style=flat-square&logo=typescript&logoColor=F4EEE8) ![React](https://img.shields.io/badge/React-1C1714?style=flat-square&logo=react&logoColor=F4EEE8) ![React Native](https://img.shields.io/badge/React_Native-1C1714?style=flat-square&logo=react&logoColor=F4EEE8) ![Expo](https://img.shields.io/badge/Expo-1C1714?style=flat-square&logo=expo&logoColor=F4EEE8) ![Next.js](https://img.shields.io/badge/Next.js-1C1714?style=flat-square&logo=nextdotjs&logoColor=F4EEE8) ![Vite](https://img.shields.io/badge/Vite-1C1714?style=flat-square&logo=vite&logoColor=F4EEE8) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1C1714?style=flat-square&logo=tailwindcss&logoColor=F4EEE8) ![Supabase](https://img.shields.io/badge/Supabase-1C1714?style=flat-square&logo=supabase&logoColor=F4EEE8) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1C1714?style=flat-square&logo=postgresql&logoColor=F4EEE8) ![Node.js](https://img.shields.io/badge/Node.js-1C1714?style=flat-square&logo=nodedotjs&logoColor=F4EEE8) ![Python](https://img.shields.io/badge/Python-1C1714?style=flat-square&logo=python&logoColor=F4EEE8) ![Docker](https://img.shields.io/badge/Docker-1C1714?style=flat-square&logo=docker&logoColor=F4EEE8) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1C1714?style=flat-square&logo=githubactions&logoColor=F4EEE8)
 
-<p>
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=D7FF4F" />
-  <img alt="React" src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=D7FF4F" />
-  <img alt="React Native" src="https://img.shields.io/badge/React%20Native-000000?style=for-the-badge&logo=react&logoColor=D7FF4F" />
-  <img alt="Expo" src="https://img.shields.io/badge/Expo-000000?style=for-the-badge&logo=expo&logoColor=D7FF4F" />
-  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase&logoColor=D7FF4F" />
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=D7FF4F" />
-  <img alt="Vite" src="https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=D7FF4F" />
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=D7FF4F" />
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=D7FF4F" />
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-000000?style=for-the-badge&logo=githubactions&logoColor=D7FF4F" />
-</p>
+### Selected work
 
-### 🚀 Featured project
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Pulse</b><br/>
+      <sub>Campus app for Loyola College, Chennai: events with QR tickets, timetable, chat, communities and a campus map. Android and iOS, plus an organizer web dashboard.</sub><br/><br/>
+      <code>Expo</code> <code>React Native</code> <code>Supabase</code>
+    </td>
+    <td width="50%" valign="top">
+      <b>PREMA</b><br/>
+      <sub>Astrology-first dating app for India. Matches are ranked by Vedic Kundli (Guna Milan), numerology and sun signs, each with a clear "why you match".</sub><br/><br/>
+      <code>TypeScript</code> <code>Turborepo</code> <code>Supabase</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b><a href="https://github.com/RohitRamR/WARDROBE-AI-GSTUDIO">Wardrobe AI</a></b><br/>
+      <sub>Digital wardrobe with an avatar, clothing uploads and AI outfit ideas, backed by a Python AI service.</sub><br/><br/>
+      <code>TypeScript</code> <code>Python</code> <code>Docker</code>
+    </td>
+    <td valign="top">
+      <b>KNOCKANTI</b><br/>
+      <sub>Delivery platform with separate customer, retailer, delivery-partner and admin apps on a shared Node server.</sub><br/><br/>
+      <code>JavaScript</code> <code>Node.js</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>Echo Forge</b><br/>
+      <sub>AI audio studio interface: mastering, stem splitting, vocal repair, voice cloning and voice swap.</sub><br/><br/>
+      <code>React</code> <code>Vite</code> <code>shadcn/ui</code>
+    </td>
+    <td valign="top">
+      <b>Websites</b><br/>
+      <sub>A national economics conference site for Loyola College, an academic portfolio for a faculty member, and a business site for Primo Distribution Services.</sub><br/><br/>
+      <code>Next.js</code> <code>Tailwind</code> <code>HTML/CSS</code>
+    </td>
+  </tr>
+</table>
 
-<a href="https://pulsecampus.expo.app"><img src="assets/pulse.png" alt="Pulse: Campus life, sorted." width="100%" /></a>
-
-**Pulse: campus life, sorted.** One app for Loyola College students: events with QR tickets, the day-order timetable, Pulse Meet for finding people, live chat, communities, an illustrated campus map, opportunities and alumni mentoring. Plus a web dashboard for organizers.
-
-`Expo SDK 58` · `React Native` · `TypeScript` · `Supabase (Postgres + RLS)` · `EAS` · `GitHub Actions`
-
-### 🛠️ More things I've built
-
-| Project | What it is | Stack |
-|---|---|---|
-| 👗 [Wardrobe AI](https://github.com/RohitRamR/WARDROBE-AI-GSTUDIO) | AI outfit and digital wardrobe app: build your avatar, add clothes, get outfit reveals | TypeScript · Supabase · Docker |
-| 📈 [ApexTrack](https://github.com/RohitRamR/ApexTrack_Repository) | Monorepo with web, mobile and backend apps | TypeScript · Turborepo · Docker |
-| 🏛️ Loyola conference website | Site for a national economics conference at Loyola College (private) | Web |
-| 📝 Mr.Blog | Smart blogging website (private) | TypeScript |
-
-### 📫 Reach me
-
-<p>
-  <a href="https://pulsecampus.expo.app"><img alt="Pulse website" src="https://img.shields.io/badge/Pulse-pulsecampus.expo.app-D7FF4F?style=for-the-badge&labelColor=000000" /></a>
-</p>
+<sub>Most of these repositories are private. Happy to walk through any of them.</sub>
